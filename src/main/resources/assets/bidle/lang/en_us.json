@@ -1,0 +1,13 @@
+{
+  "itemGroup.bidle": "Example Mod Tab",
+  "block.bidle.example_block": "Example Block",
+  "item.bidle.example_item": "Example Item",
+
+  "bidle.configuration.title": "Bidle Configs",
+  "bidle.configuration.section.bidle.common.toml": "Bidle Configs",
+  "bidle.configuration.section.bidle.common.toml.title": "Bidle Configs",
+  "bidle.configuration.items": "Item List",
+  "bidle.configuration.logDirtBlock": "Log Dirt Block",
+  "bidle.configuration.magicNumberIntroduction": "Magic Number Text",
+  "bidle.configuration.magicNumber": "Magic Number"
+}
